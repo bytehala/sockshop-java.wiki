@@ -42,3 +42,6 @@ Based on the docker-compose.yml file, the components (aka services) are:
     - image: weaveworksdemos/user-db:0.4.0
   - user-sim:
     - image: weaveworksdemos/load-test:0.1.1
+
+# [Dev Notes](https://github.com/bytehala/sockshop-java/wiki/Dev-Notes)
+Read the day-based dev notes if you're interested about how this project progressed from the start.
