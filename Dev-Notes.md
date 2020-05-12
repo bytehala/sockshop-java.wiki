@@ -1,2 +1,3 @@
-TODO
- - will contain links to day-based note pages
+
+- [2020_05_12](https://github.com/bytehala/sockshop-java/wiki/Notes_2020_05_12)
+- TODO
